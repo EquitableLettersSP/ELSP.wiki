@@ -34,9 +34,9 @@ Because John is likely to be busy next month, we are meeting at a later time of 
 
 # Tasks for next meeting:
 
-All - add to guidelines for review text document on develop branch of ELSP
-Angeline - put up guidelines for review document on ELSP, work with Alexa to write good/bad nomination letters, provide anyone who needs it here with help using GitHub
-Alexa - Work with Angeline on writing good/bad nomination letters
-Kate - Finish good undergraduate recommendation letter, talk to NRL folks about time/resources spent on this project
-Mack - Write bad race/socioeconomic class PhD-to-postoc recommendation letter
-Mel - Add a navigation bar to the webpage
+* All - add to guidelines for review text document on develop branch of ELSP
+* Angeline - put up guidelines for review document on ELSP, work with Alexa to write good/bad nomination letters, provide anyone who needs it here with help using GitHub
+* Alexa - Work with Angeline on writing good/bad nomination letters
+* Kate - Finish good undergraduate recommendation letter, talk to NRL folks about time/resources spent on this project
+* Mack - Write bad race/socioeconomic class PhD-to-postoc recommendation letter
+* Mel - Add a navigation bar to the webpage
