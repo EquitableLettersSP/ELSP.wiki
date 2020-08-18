@@ -1,8 +1,6 @@
-Date: 18 Aug 2020
+Date and Time: 18 Aug 2020 15:00 BST, 10:00 EDT, 07:00 PDT 
 Present: Angeline, Kate, Alexa, Mack, Melissa
 Apologies: John
-
-Summary, not actual minutes.
 
 # Sample recommendation letters
 
@@ -31,6 +29,8 @@ Melissa updated develop branch to have a nicer format, with each section on the 
 # Set the next meeting time
 
 Because John is likely to be busy next month, we are meeting at a later time of day to accommodate those living on the West Coast.
+
+14 Sept 2020 18:00 BST, 13:00 EDT, 10:00 PDT
 
 # Tasks for next meeting:
 
