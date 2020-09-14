@@ -46,6 +46,7 @@ Kate had discussed this project with NRL line manager Dr. McDonald, who did not 
 
 
 Tasks for next meeting:
+-----------------------
 - All - Tackle forms discussed above in `review_guidelines` branch
 - Angeline - arrange next meeting, work on nomination letters with Alexa, provide GitHub support
 - Alexa - Work with Angeline on writing good/bad nomination letters
