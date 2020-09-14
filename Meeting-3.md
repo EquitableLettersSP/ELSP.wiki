@@ -47,8 +47,13 @@ Kate had discussed this project with NRL line manager Dr. McDonald, who did not 
 
 Tasks for next meeting:
 All - Tackle forms discussed above in `review_guidelines` branch
+
 Angeline - arrange next meeting, work on nomination letters with Alexa, provide GitHub support
+
 Alexa - Work with Angeline on writing good/bad nomination letters
+
 Kate - Finish good undergraduate recommendation letter, focusing on replacing bad sections of Mack's letter with good text.
+
 Mack - Upload bad race/socioeconomic class PhD-to-postoc recommendation letter and provide good text that would fix the letter.
+
 Mel - Fix the javascript in the letter behaviour.  Add a toggle for names and genders to the letters.  Add more example letters.  Make a live version of the web page based off of the current develop branch.
