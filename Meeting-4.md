@@ -16,7 +16,7 @@ Reviewer guidelines
 -------------------
 No progress was made in this area, but assigned Mack, Alexa, and Angeline different parts of the documentation to complete before the next meeting.  Alexa brought up the desire for feedback from the people involved and Angeline brought up the idea of sending out a survey to all participants after the first year.  Alexa and Mack agreed that this was a good idea.
 
-Necessary documents (from Meeting 3 notes):
+Necessary documents (from - [Meeting 3 notes](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-3)):
 - For submitters: a page/form laying out what we need from them that will include:
   - The target institution
   - Recommendation letter level
