@@ -17,19 +17,19 @@ Reviewer guidelines
 No progress was made in this area, but assigned Mack, Alexa, and Angeline different parts of the documentation to complete before the next meeting.  Alexa brought up the desire for feedback from the people involved and Angeline brought up the idea of sending out a survey to all participants after the first year.  Alexa and Mack agreed that this was a good idea.
 
 Necessary documents (from - [Meeting 3 notes](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-3)):
-- For submitters: a page/form laying out what we need from them that will include:
+- **For submitters**: a page/form laying out what we need from them that will include:
   - The target institution
   - Recommendation letter level
   - Conflicted reviewers (optional)
   - Write race/gender/career level (optional)
   - Current recommendation letter (accepted formats: .docx, .pdf, .txt)
-- For reviewers: a page/form laying out what we need from them that will include:
+- **For reviewers**: a page/form laying out what we need from them that will include:
   - Initial and final gender bias percentages
   - Checklist of things to look for (reviewer guidelines)
   - List of people who were included in the review process
   - Recommended revisions (accepted formats: .docx, .pdf, .txt)
-- A code of conduct for reviewers
-- A form for editor emails
+- A **code of conduct** for reviewers
+- A form for **editor emails**
   - Acknowledging receipt of submission
   - Requesting review
   - Acknowledging receipt of review
@@ -55,8 +55,8 @@ In a post-meeting discussion with Melissa:
 
 Tasks for next meeting:
 -----------------------
-- Angeline - arrange next meeting, write up minutes, work the `for reviewers` documents, provide GitHub support.
-- Alexa - Work on the `for submitters` documents.
+- Angeline - arrange next meeting, write up minutes, work the **for reviewers** documents, provide GitHub support.
+- Alexa - Work on the **for submitters** documents.
 - Kate - Finish good undergraduate recommendation letter.
-- Mack - Work on the `editor email` documents and code of conduct.
+- Mack - Work on the **editor email** documents and code of conduct.
 - Mel - Make a live version of the web page based off of the current develop branch (after merging develop into main); display the letters and add hover-text.
