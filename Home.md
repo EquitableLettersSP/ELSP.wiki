@@ -2,6 +2,7 @@ Welcome to the ELSP wiki!
 
 Currently used to keep a summary of meeting notes.
 
+- [Meeting 6](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-6)
 - [Meeting 5](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-5)
 - [Meeting 4](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-4)
 - [Meeting 3](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-3)
