@@ -16,8 +16,8 @@ Angeline brought up the structure of the organization.  Alexa said that it sound
 - [NRL Org Chart](https://www.nrl.navy.mil/About-Us/Organizational-Structure/)
 - [NASA Org Chart](https://science.gsfc.nasa.gov/heliophysics/orgchart)
 
-Tasks for next meeting:
------------------------
+Tasks for next meeting (8 Feb 2020):
+------------------------------------
 - Angeline - arrange next meeting, write up minutes, provide GitHub support, create an org chart.
 - Alexa - Review pull requests when tagged.
 - Kate - Review pull requests when tagged.
