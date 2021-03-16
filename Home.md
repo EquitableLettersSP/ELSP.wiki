@@ -1,5 +1,7 @@
 Welcome to the ELSP wiki!
 
+[Known links to ELSP](https://github.com/EquitableLettersSP/ELSP/wiki/Pages-Linking-to-ELSP)
+
 Currently used to keep a summary of meeting notes.
 
 - [Meeting 10](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-10)
