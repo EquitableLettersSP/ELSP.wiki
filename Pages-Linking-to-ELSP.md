@@ -7,3 +7,4 @@ Here are a list of known pages linking to ELSP as a resource
 Here are articles featuring ELSP
 
 - [MIST News](https://www.mist.ac.uk/news/274-equitable-letters-in-space-physics-elsp)
+- [UK Solar Physics](https://www.uksolphys.org/general-news/equitable-letters/)
