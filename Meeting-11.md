@@ -40,9 +40,9 @@ Since our roll out, we've had decent engagement with the community.  Currently w
 Tasks for next meeting (3 May 2021 11:00 EST - pre-apologies from John who will be on holiday):
 -----------------------------------------------------------------------------------------------
 - Angeline - arrange next meeting, write up minutes, provide GitHub support, start ELSP poster, start ELSP white paper, 
-             review PRs when tagged.
-- Alexa - Contact AGU about adding a link to ELSP, review pull requests and governing documents when tagged.
-- Kate - Review pull requests and governing documents when tagged.
-- Mack - Draft a bad recommendation letter for a non-binary person and review pull requests when tagged.
+             add to Letter article, review PRs when tagged.
+- Alexa - Contact AGU about adding a link to ELSP, add to Letter article, review PRs when tagged.
+- Kate - Add to Letter article and review PRs when tagged.
+- Mack - Draft a bad recommendation letter for a non-binary person, add to Letter article, and review PRs when tagged.
 - Mel - Review https://github.com/EquitableLettersSP/ELSP/pull/34, address Issue #30.
-- John - Look into a NAM presentation and review pull requests and governing documents when tagged.
+- John - Look into a NAM presentation, add to Letter article, and review PRs when tagged.
