@@ -11,7 +11,7 @@ Discussed Director Resources
 Mack re-reviewed pull request during meeting, allowing the governing documents to be merged into the Director Resources. 
  Kate's review of the presentation pull request is outstanding.
 
-Tasks for next meeting (3 May 2021 11:00 EST - pre-apologies from John who will be on holiday):
+Tasks for next meeting (1 June 2021 11:00 EST):
 -----------------------------------------------------------------------------------------------
 - Angeline - arrange next meeting, write up minutes, provide GitHub support, revise bad non-binary letter, create training
              resources, add to Letter article, review PRs when tagged.
