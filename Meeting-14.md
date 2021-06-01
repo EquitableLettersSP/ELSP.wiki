@@ -14,8 +14,8 @@ Angeline proposed starting a group review of the bad non-binary letter Mack wrot
 2) Read through the letter.  If you find it helpful, highlight the things that jump out at you.  This can be things that make you question the quality of the candidate, make you uncomfortable, are hard to read, or are just typos.
 3) Fix the typos
 4) Two options:
-  1) Look at the number of compliments in the original version.  These will be the areas that require supporting evidence.
-  2) Work out ways to change back-handed compliments into real compliments
+  - Look at the number of compliments in the original version.  These will be the areas that require supporting evidence.
+  - Work out ways to change back-handed compliments into real compliments
 
 Tasks for next meeting (14 June 2021 10:00 EST):
 -----------------------------------------------------------------------------------------------
