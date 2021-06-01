@@ -17,7 +17,7 @@ Angeline proposed starting a group review of the bad non-binary letter Mack wrot
   1) Look at the number of compliments in the original version.  These will be the areas that require supporting evidence.
   2) Work out ways to change back-handed compliments into real compliments
 
-Tasks for next meeting (14 June 2021 11:00 EST):
+Tasks for next meeting (14 June 2021 10:00 EST):
 -----------------------------------------------------------------------------------------------
 - Angeline - arrange next meeting, write up minutes, provide GitHub support, revise bad non-binary letter, create training
              resources, add to Letter article, review PRs when tagged.
