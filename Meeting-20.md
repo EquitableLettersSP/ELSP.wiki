@@ -18,7 +18,7 @@ Discussed the website issues
 - John completed several issues, only two are remaining.
 - Angeline and Mack plan to take on the issue of adding the non-binary letters together.
 
-Tasks for next meeting (4 SOctober 2021 09:30 EST, 14:30 BST):
+Tasks for next meeting (4 October 2021 09:30 EST, 14:30 BST):
 -----------------------------------------------------------
 - Angeline - Write up minutes, provide GitHub support, add to Letter article, tackle non-binary Issue for the next
              Milestone, and review PRs when tagged.
