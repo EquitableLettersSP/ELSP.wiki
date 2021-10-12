@@ -24,17 +24,17 @@ Discussed the training session
 Going Live
 ----------
 Places to send notifications to once we update the website:
-- MIST
-- CEDAR
-- GEM
-- SPA
-- SHINE
-- UK Solar
-- UK Planetary
-- NRL WISE
-- NRL Pipeline
-- Internal NASA?
-- Others?
+- [x] MIST
+- [ ] CEDAR
+- [ ] GEM
+- [ ] SPA
+- [ ] SHINE
+- [ ] UK Solar
+- [ ] UK Planetary
+- [ ] NRL WISE
+- [ ] NRL Pipeline
+- [ ] Internal NASA?
+- [ ] Others?
 
 Tasks for next meeting (11 October 2021 09:30 EST, 14:30 BST):
 -----------------------------------------------------------
