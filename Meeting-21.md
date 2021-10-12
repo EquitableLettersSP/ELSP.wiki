@@ -31,8 +31,8 @@ Places to send notifications to once we update the website:
 - [ ] SHINE
 - [ ] UK Solar
 - [ ] UK Planetary
-- [ ] NRL WISE
-- [ ] NRL Pipeline
+- [x] NRL WISE
+- [x] NRL Pipeline
 - [ ] Internal NASA?
 - [ ] Others?
 
