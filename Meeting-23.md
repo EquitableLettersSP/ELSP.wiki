@@ -14,8 +14,8 @@ Discussed current tasks
 
 Tasks for next meeting (01 November 2021 09:30 EST, 14:30 BST):
 -----------------------------------------------------------
-- Angeline - Write up minutes, provide GitHub support, add to Letter article, and review PRs when tagged.
-- Alexa - Add to Letter article, and review PRs when tagged.
+- Angeline - Write up minutes, provide GitHub support, create a newsletter issue (https://github.com/EquitableLettersSP/ELSP/issues/51), add to Letter article, and review PRs when tagged.
+- Alexa - Promote ELSP at NASA, Add to Letter article, and review PRs when tagged.
 - Kate - Promote ELSP with URSI women's group, add to Letter article, tackle Issues for the next Milestone, and review PRs when tagged.
 - Mack - Promote ELSP with CEDAR Task Force, sort out CEDAR mailing list problem, add to Letter article, and review PRs when tagged.
-- John - Add to Letter article and review PRs when tagged.
+- John - Promote ELSP to other UK communities, add to Letter article and review PRs when tagged.
