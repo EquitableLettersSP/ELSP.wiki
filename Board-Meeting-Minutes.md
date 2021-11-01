@@ -1,3 +1,4 @@
+- [Meeting 24](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-24)
 - [Meeting 23](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-23)
 - [Meeting 21](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-21)
 - [Meeting 20](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-20)
