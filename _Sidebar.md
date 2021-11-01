@@ -1,4 +1,4 @@
 - [Home](https://github.com/EquitableLettersSP/ELSP/wiki/Home)
 - [Minutes](https://github.com/EquitableLettersSP/ELSP/wiki/Board-Meeting-Minutes)
-   - [Lastest Meeting](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-23)
+   - [Lastest Meeting](https://github.com/EquitableLettersSP/ELSP/wiki/Meeting-24)
 - [Links to ELSP](https://github.com/EquitableLettersSP/ELSP/wiki/Pages-Linking-to-ELSP)
