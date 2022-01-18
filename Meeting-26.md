@@ -17,7 +17,7 @@ Discussed Repositories
 ----------------------
 - Angeline brought up the two existing pull requests that are awaiting review in the DirectorResources repository.
 
-Tasks for next meeting (25 April 2021 09:30 ET, 15:30 GMT):
+Tasks for next meeting (25 April 2022 09:30 ET, 15:30 GMT):
 -----------------------------------------------------------
 - Angeline - Write up minutes, provide GitHub support, add to Letter article, and tackle outstanding issues.
 - Alexa - Print business cards, promote ELSP at NASA/AGU, add to Letter article, and tackle outstanding issues.
