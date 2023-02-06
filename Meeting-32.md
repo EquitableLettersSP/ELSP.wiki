@@ -11,7 +11,7 @@ Reviewed outstanding tasks
 Tasks for next meeting (3 April 2023 09:00 ET, 15:00 GMT):
 -----------------------------------------------------------
 - Angeline - Write up minutes, create release for webpage.
-- Alexa - Submit nugget about Letter article, provide reviews when requested.
+- Alexa - Submit nugget about Letter article, provide reviews when requested._ Completed NASA form on Mon. Feb 6th, Still to do: Make sure to check the next email from Nicky to see if it comes out_
 - Kate - Provide reviews when requested.
 - Mack - Provide review to pull request: https://github.com/EquitableLettersSP/ELSP/pull/69.
 - John - Provide meeting links, provide reviews when requested.
