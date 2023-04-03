@@ -7,7 +7,7 @@ Reviewed outstanding tasks
 - Alexa send a nugget on the Letter article to NASA, and there may be an upcoming feature on ELSP.
 - Angeline shared ELSP and SOARS resources with Smith, Alexa and Angeline discussed that it would be valuable to reach out to our undergraduate institutions.
 
-Tasks for next meeting (3 April 2023 09:00 ET, 15:00 GMT):
+Tasks for next meeting (TBD 2023 09:00 ET, 15:00 GMT):
 -----------------------------------------------------------
 - Angeline - Write up minutes, send out when2meet, attend DEI session at EGU.
 - Alexa - Check up with the nugget about Letter article, talk to undergrad advisor about ELSP, present at EGU.
