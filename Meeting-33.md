@@ -9,7 +9,7 @@ Reviewed outstanding tasks
 
 Tasks for next meeting (TBD 2023 09:00 ET, 15:00 GMT):
 -----------------------------------------------------------
-- Angeline - Write up minutes, send out when2meet, attend DEI session at EGU.
+- Angeline - Write up minutes, set meeting time (https://www.when2meet.com/?19472520-WDIRV), attend DEI session at EGU.
 - Alexa - Check up with the nugget about Letter article, talk to undergrad advisor about ELSP, present at EGU.
 - Kate - Provide reviews when requested.
 - Mack - Provide review when requested.
