@@ -14,7 +14,7 @@ Reviewed outstanding tasks
 - No uptick in ELSP requests since CEDAR, the plenary slides don't seem like a great way to drive engagement.  A poster or talk would be better.
 - Discussed board turn-over briefly, Angeline volunteered to write up a potential procedure in our docs to look over next meeting
 
-Tasks for next meeting (TBD Oct 2023 XX:00 ET, YY:00 GMT):
+Tasks for next meeting (2nd Oct 2023 10:00 ET, 15:00 GMT):
 -----------------------------------------------------------
 - Angeline - Write up minutes, write up board turn-over procedure, set meeting time.
 - Alexa - Look into ways to incorporate as a non-profit, fill out when2meet.
